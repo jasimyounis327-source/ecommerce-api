@@ -1,13 +1,12 @@
 name: Run Integration Tests
 
 on:
-  push: # Run automatically on every push
+  push:
 
 jobs:
   test:
     runs-on: ubuntu-latest
 
-    # Start a real PostgreSQL database service inside the GitHub Actions runner
     services:
       postgres:
         image: postgres:16
